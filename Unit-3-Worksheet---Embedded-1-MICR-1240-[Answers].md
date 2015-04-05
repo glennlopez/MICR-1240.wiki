@@ -1,5 +1,3 @@
-**Disclaimer: ** These questions may or may not be worth marks! From this point on, if you decide to copy the answers and hand them in, the college **WILL **consider that "cheating". As i've said before, GPA is worthless in real life; you either know the info or you don't and if you want to cheat yourselves good for you, you're missing out (you can't use the tools you don't have).
-
 1) What is the Stack Pointer? How is the stack pointer used during an Interrupt Request [2]?
 
 2) What happened to the Program Counter that causes the CPU to execute the IRS [2]?
